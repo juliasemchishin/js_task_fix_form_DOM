@@ -1,0 +1,2 @@
+var e=document.querySelectorAll("form input"),t=!0,r=!1,l=void 0;try{for(var a,n=e[Symbol.iterator]();!(t=(a=n.next()).done);t=!0){var o=a.value,i=o.getAttribute("id"),u=o.getAttribute("name"),c=document.createElement("label"),d=u.replace(/([A-Z])/g," $1"),f=d.charAt(0).toUpperCase()+d.slice(1);c.textContent=f,c.classList.add("field-label"),c.setAttribute("for",i),o.parentNode.insertBefore(c,o),o.setAttribute("placeholder",f)}}catch(e){r=!0,l=e}finally{try{t||null==n.return||n.return()}finally{if(r)throw l}}
+//# sourceMappingURL=index.04cdc4f3.js.map
